@@ -1,13 +1,13 @@
-# ¡Hola 👋, soy Dylan Acevedo Villena!
+# Hi 👋, I'm Dylan Acevedo Villena!
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desarrollador+Full+Stack+%7C+Python+%2B+FastAPI+%C2%B7+Angular;Sistemas+de+RRHH%2C+asistencia+biom%C3%A9trica+y+firma+electr%C3%B3nica;PostgreSQL+%C2%B7+Docker+%C2%B7+CI%2FCD+%C2%B7+Microservicios;Orquestando+agentes+de+IA+para+desarrollar+m%C3%A1s+r%C3%A1pido" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+Python+%2B+FastAPI+%C2%B7+Angular;HR+systems%2C+biometric+attendance+and+e-signatures;PostgreSQL+%C2%B7+Docker+%C2%B7+CI%2FCD+%C2%B7+Microservices;Orchestrating+AI+agents+to+ship+faster" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  📍 <b>Trujillo, Perú</b> &nbsp;|&nbsp; 🎓 <b>Ingeniería de Computación y Sistemas (UPAO)</b> &nbsp;|&nbsp; 🌐 <b>Inglés avanzado (CIDUNT)</b>
+  📍 <b>Trujillo, Peru</b> &nbsp;|&nbsp; 🎓 <b>Computer and Systems Engineering (UPAO)</b> &nbsp;|&nbsp; 🌐 <b>Advanced English (CIDUNT)</b>
 </p>
 
 <p align="center">
@@ -18,17 +18,17 @@
 
 ---
 
-### 💼 En qué trabajo hoy
+### 💼 What I'm working on
 
-- 🏢 Plataforma de **gestión de personas** en microservicios: SSO con JWT RS256, permisos por rol, asistencia, horarios, vacaciones y planillas.
-- 🖐️ Integración con **huelleros Hikvision (ISAPI)**: ETL de marcaciones en tiempo real hacia la plataforma.
-- ✍️ **Firma electrónica** de documentos laborales, con constancias en almacenamiento de objetos (MinIO).
-- 🤖 **Bot de WhatsApp** para convocar personal eventual, integrado con la plataforma.
-- 🧠 Desarrollo con **agentes de IA en paralelo** (planificación, revisión de código, integración y documentación).
+- 🏢 A **people management** platform built on microservices: SSO with JWT RS256, role-based permissions, attendance, schedules, vacations and payroll.
+- 🖐️ Integration with **Hikvision fingerprint terminals (ISAPI)**: real-time ETL of clock-ins into the platform.
+- ✍️ **Electronic signature** of employment documents, with certificates stored in object storage (MinIO).
+- 🤖 A **WhatsApp bot** for calling in temporary staff, integrated with the platform.
+- 🧠 Development with **AI agents working in parallel** (planning, code review, integration and documentation).
 
 ---
 
-### 🛠️ Lo que más uso
+### 🛠️ What I use most
 
 #### 🔹 Backend
 <p align="left">
@@ -50,7 +50,7 @@
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
-#### 🔹 Datos y almacenamiento
+#### 🔹 Data and storage
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
@@ -58,7 +58,7 @@
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-#### 🔹 DevOps e infraestructura
+#### 🔹 DevOps and infrastructure
 <p align="left">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
@@ -67,7 +67,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-#### 🔹 Integraciones e IA
+#### 🔹 Integrations and AI
 <p align="left">
   <img src="https://img.shields.io/badge/Hikvision_ISAPI-E60012?style=for-the-badge&logoColor=white" alt="Hikvision" />
   <img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
@@ -76,7 +76,7 @@
 </p>
 
 <details>
-<summary>También he trabajado con…</summary>
+<summary>I've also worked with…</summary>
 <p align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white" alt="Spring Boot" />
@@ -94,23 +94,23 @@
 
 ---
 
-### 🚀 Proyectos destacados
+### 🚀 Featured projects
 
-| Proyecto | Qué hace | Tecnologías |
+| Project | What it does | Tech |
 | :--- | :--- | :--- |
-| 👥 **Plataforma de Gestión de Personas** *(privado)* | Microservicios de SSO, asistencia biométrica, horarios por regla, vacaciones, firma electrónica y planillas; desplegado con CI/CD. | `FastAPI` `Angular` `PostgreSQL` `MinIO` `Docker` |
-| 🖐️ **ETL de huelleros Hikvision** *(privado)* | Recepción de eventos ISAPI y conversión a marcaciones en segundos, con equivalencias de usuarios y monitoreo. | `Python` `ISAPI` `PostgreSQL` |
-| 🤖 **Bot de convocatoria de eventuales** *(privado)* | Bot de WhatsApp que confirma personal por sede y envía la lista al tareo de la plataforma. | `FastAPI` `WhatsApp API` `PostgreSQL` |
-| 🍽️ **Gestión y reservas para restaurante** | Mesas, comandas en tiempo real y transacciones ACID. | `Java` `Spring Boot` `Angular` `PostgreSQL` |
+| 👥 **People Management Platform** *(private)* | Microservices for SSO, biometric attendance, rule-based schedules, vacations, electronic signatures and payroll; deployed with CI/CD. | `FastAPI` `Angular` `PostgreSQL` `MinIO` `Docker` |
+| 🖐️ **Hikvision fingerprint terminal ETL** *(private)* | Receives ISAPI events and turns them into clock-ins within seconds, with user mapping and monitoring. | `Python` `ISAPI` `PostgreSQL` |
+| 🤖 **Temporary staff call-in bot** *(private)* | WhatsApp bot that confirms staff per site and sends the list to the platform's time tracking. | `FastAPI` `WhatsApp API` `PostgreSQL` |
+| 🍽️ **Restaurant management and reservations** | Tables, real-time orders and ACID transactions. | `Java` `Spring Boot` `Angular` `PostgreSQL` |
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 📊 GitHub stats
 
 <div align="center">
-  <!-- Reemplaza TU-INSTANCIA por tu despliegue propio de github-readme-stats (ver instrucciones) -->
-  <img src="https://TU-INSTANCIA.vercel.app/api?username=eddyacv&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="GitHub Stats" height="165" />
-  <img src="https://TU-INSTANCIA.vercel.app/api/top-langs/?username=eddyacv&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="165" />
+  <!-- Replace YOUR-INSTANCE with your own github-readme-stats deployment (see instructions) -->
+  <img src="https://YOUR-INSTANCE.vercel.app/api?username=eddyacv&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="GitHub Stats" height="165" />
+  <img src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=eddyacv&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" height="165" />
 </div>
 
 <div align="center">
@@ -120,9 +120,9 @@
 ---
 
 <div align="center">
-  <h3>📫 ¡Conectemos!</h3>
-  <p>Abierto a proyectos de backend, integraciones y arquitectura de software.</p>
-  <a href="https://www.linkedin.com/in/dylan-acevedo-villena/"><img src="https://img.shields.io/badge/Conectar_en-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <h3>📫 Let's connect!</h3>
+  <p>Open to backend, integration and software architecture projects.</p>
+  <a href="https://www.linkedin.com/in/dylan-acevedo-villena/"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:dylan.acevedo2843@gmail.com"><img src="https://img.shields.io/badge/Enviar-Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:dylan.acevedo2843@gmail.com"><img src="https://img.shields.io/badge/Send-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
